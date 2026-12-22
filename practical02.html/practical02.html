@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Event Registration</title>
+</head>
+
+<body>
+
+    <h1>College Fest 2026 - Event Registration</h1>
+
+    <p>
+        Welcome to our Annual College Fest!
+        Participate in exciting technical, cultural,
+        sports and quiz competitions. Register yourself
+        by filling out the form below.
+    </p>
+
+    <hr>
+
+    <h2>Registration Form</h2>
+
+    <form>
+
+        <!-- Participant Name -->
+        <label for="name">Participant Name:</label><br>
+        <input type="text" id="name" name="name"
+        placeholder="Enter your name" required>
+        <br><br>
+
+        <!-- Email -->
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email"
+        placeholder="Enter your email" required>
+        <br><br>
+
+        <!-- Phone Number -->
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone"
+        pattern="[0-9]{10}" maxlength="10"
+        placeholder="Enter 10 digit number" required>
+        <br><br>
+
+        <!-- Date of Birth -->
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required>
+        <br><br>
+
+        <!-- Event Category -->
+        <label>Select Event Category:</label><br>
+
+        <input type="radio" id="technical"
+        name="event" value="Technical" required>
+        <label for="technical">Technical Event</label><br>
+
+        <input type="radio" id="cultural"
+        name="event" value="Cultural">
+        <label for="cultural">Cultural Event</label><br>
+
+        <input type="radio" id="sports"
+        name="event" value="Sports">
+        <label for="sports">Sports Event</label><br>
+
+        <input type="radio" id="quiz"
+        name="event" value="Quiz">
+        <label for="quiz">Quiz Competition</label>
+
+        <br><br>
+
+        <!-- Terms and Conditions -->
+        <input type="checkbox" id="terms"
+        name="terms" required>
+        <label for="terms">
+            I accept the Terms and Conditions.
+        </label>
+
+        <br><br>
+
+        <!-- Buttons -->
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
+
